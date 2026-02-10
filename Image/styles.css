@@ -42,7 +42,7 @@ nav a:hover {
 
 /* Header */
 header {
-    background-color: #222;
+    background-color: #003366;
     color: white;
     padding: 80px 20px 60px;
     text-align: center;
@@ -85,6 +85,12 @@ header {
 .promo a:hover {
     background-color: orange;
 }
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
 
 /* Footer */
 footer {
