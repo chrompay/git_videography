@@ -39,10 +39,10 @@
 .contact_type {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 15px;
 }
 .contact_type img {
-  width: 70px;
+  width: 45px;
 }
 .contact_type h3 {
   margin-bottom: 10px;
